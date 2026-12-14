@@ -1,5 +1,5 @@
+<h1 align="center">Hi, I'm Vivek Venugopal</h1>
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-<h1 align="center">Vivek Venugopal</h1>
 
 <p align="center">
   Software Engineer · Backend · AI/ML · Full Stack · Cloud &amp; DevOps
@@ -13,7 +13,7 @@
 
 ---
 
-## About
+## About Me
 
 Software Engineer with a Computer Science and Engineering background, currently at **Lealabs Private Limited**, working on backend services and cross-platform applications.
 
